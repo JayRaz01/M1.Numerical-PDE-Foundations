@@ -51,7 +51,7 @@ def main():
     plt.colorbar(label='Temperature')
     plt.xlabel('Position')
     plt.ylabel('Time')
-    plt.title('Heat Equation Solution (Backward Euler)')
+    plt.title('1D Heat Equation Solution (Backward Euler)')
     plt.show()
 
 if __name__ == "__main__":
